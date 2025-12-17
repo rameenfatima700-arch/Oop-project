@@ -1,0 +1,4 @@
+package model;
+public enum ServiceType {
+    ELECTRICAL, PLUMBING, APPLIANCE_REPAIR, COOLING_HEATING, PAINTING, FURNITURE, OTHER
+}

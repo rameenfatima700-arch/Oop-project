@@ -1,0 +1,168 @@
+--------------------------------------------------
+DATE: 2025/12/14 21:24:38
+CLIENT: azka (12363363727)
+WORKER: Usman Repair (APPLIANCE_REPAIR)
+STATUS: COMPLETED
+RATING: 3 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/15 08:34:48
+CLIENT: rameen (12368903333)
+WORKER: Shahid Appliance (APPLIANCE_REPAIR)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/15 08:40:42
+CLIENT: zara (12344444499)
+WORKER: Riaz Painter (PAINTING)
+STATUS: COMPLETED
+RATING: 3 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/15 08:50:29
+CLIENT: fahad (12357844444)
+WORKER: Shahid Appliance (APPLIANCE_REPAIR)
+STATUS: COMPLETED
+RATING: 2 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/15 09:02:59
+CLIENT: azka (12222222222)
+WORKER: Tariq Pipe (PLUMBING)
+STATUS: COMPLETED
+RATING: 2 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/15 09:09:53
+CLIENT: ahmad (12346888888)
+WORKER: Naeem Wireman (ELECTRICAL)
+STATUS: COMPLETED
+RATING: 2 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/16 18:09:20
+CLIENT: faria (09764333333)
+WORKER: Ahmad Plumber (PLUMBING)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/16 18:13:02
+CLIENT: zara (12336666666)
+WORKER: Junaid Plumber (PLUMBING)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/16 19:55:21
+CLIENT: oshan (12345566666)
+WORKER: Hameed Repair (APPLIANCE_REPAIR)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/16 23:54:33
+CLIENT: waqas (03006941045)
+WORKER: Ahmad Plumber (PLUMBING)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 08:04:06
+CLIENT: TT (44444444444)
+WORKER: Hassan HVAC (COOLING_HEATING)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 08:15:40
+CLIENT: D (11111111111)
+WORKER: Hameed Repair (APPLIANCE_REPAIR)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 08:20:56
+CLIENT: RF (44444333333)
+WORKER: Tariq Pipe (PLUMBING)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 08:44:30
+CLIENT: ZARA (13333333333)
+WORKER: Imran Electric (ELECTRICAL)
+STATUS: COMPLETED
+RATING: 2 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 08:52:03
+CLIENT: ALI (13333333333)
+WORKER: Ahmad Plumber (PLUMBING)
+STATUS: COMPLETED
+RATING: 3 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 08:52:35
+CLIENT: ALI (13333333333)
+WORKER: Usman Repair (APPLIANCE_REPAIR)
+STATUS: COMPLETED
+RATING: 2 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 09:05:00
+CLIENT: AZKA (22222222222)
+WORKER: Shahid Appliance (APPLIANCE_REPAIR)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 10:24:03
+CLIENT: zara (12346777777)
+WORKER: Ahmad Plumber (PLUMBING)
+STATUS: COMPLETED
+RATING: 2 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 10:42:07
+CLIENT: ahmad (03006789978)
+WORKER: Tariq Pipe (PLUMBING)
+STATUS: COMPLETED
+RATING: 3 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 10:47:28
+CLIENT: amar (03006789090)
+WORKER: Bilal Furniture (FURNITURE)
+STATUS: COMPLETED
+RATING: 4 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 11:25:51
+CLIENT: waqas (03333388888)
+WORKER: Ahmad Plumber (PLUMBING)
+STATUS: COMPLETED
+RATING: 2 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 11:27:42
+CLIENT: zaroon (03666666766)
+WORKER: Imran Electric (ELECTRICAL)
+STATUS: COMPLETED
+RATING: 2 Stars
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 13:38:34
+CLIENT: rameen (26788888888)
+WORKER: Ahmad Plumber (PLUMBING)
+STATUS: COMPLETED
+RATING: 1 Star
+--------------------------------------------------
+--------------------------------------------------
+DATE: 2025/12/17 14:56:59
+CLIENT: ahmad (03999999999)
+WORKER: Ali Jan (ELECTRICAL)
+STATUS: COMPLETED
+RATING: 3 Stars
+--------------------------------------------------
